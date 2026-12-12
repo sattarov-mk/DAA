@@ -7,7 +7,7 @@ class Solution {
     final Queue<List<int>> queue = Queue<List<int>>();
     int freshCount = 0;
 
-    // 1. Добавляем все изначально гнилые апельсины и считаем свежие
+    // добавляем все гнилые и считаем свежие
     for (int r = 0; r < rows; r++) {
       for (int c = 0; c < cols; c++) {
         if (grid[r][c] == 2) {
@@ -28,7 +28,7 @@ class Solution {
       [0, 1],
     ];
 
-    // 2. Поуровневый BFS
+    //поуровневый BFS
     while (queue.isNotEmpty && freshCount > 0) {
       final int levelSize = queue.length;
       minutes++;
